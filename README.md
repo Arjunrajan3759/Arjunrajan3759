@@ -1,16 +1,31 @@
-## Hi there 👋
+# Arjun Karuthirumarajan
 
-<!--
-**Arjunrajan3759/Arjunrajan3759** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**AI systems · Hardware-aware ML · Robotics**
 
-Here are some ideas to get you started:
+Building at the intersection of models, accelerators, and physical agents.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## Focus Areas
+
+### AI
+- Local LLM orchestration, agent reasoning, noise characterization of generative engines
+- Key work: [Tether.AI](https://github.com/Arjunrajan3759/Tether.AI) · [Route-Reasoning](https://github.com/Arjunrajan3759/Route-Reasoning) · [Noise-characterization...](https://github.com/Arjunrajan3759/Noise-characterization-of-generative-engines)
+
+### AI Accelerators & MLSoCs
+- Hardware-aware optimization, on-device inference constraints, MLSoC pipelines
+- (Add specific projects / notes here as they land)
+
+### Robotics
+- Geometry/safety harnesses, micro-ROS nodes, motor control loops
+- Key work: [GeoGuard_Harness](https://github.com/Arjunrajan3759/GeoGuard_Harness) · [ROS-compatible-motor-controller](https://github.com/Arjunrajan3759/ROS-compatible-motor-controller)
+
+---
+
+## Stack (selected)
+Python · Go · ROS 2 / micro-ROS · C · local LLM tooling
+
+---
+
+## Contact
+[GitHub](https://github.com/Arjunrajan3759) · (add email / LinkedIn / X if desired)
