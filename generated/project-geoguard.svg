@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="206" viewBox="0 0 960 206" role="img">
+<title>GeoGuard — Whose left, the camera’s or the robot’s?</title>
+<rect width="960" height="206" fill="#080808"/>
+<path d="M1 1H959V205H1Z" fill="#101010" stroke="#292929" stroke-width="2" />
+<text x="36" y="41" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="17" font-weight="400" letter-spacing="0" fill="#B8B8B8">01  /  Go / Robotics</text>
+<text x="36" y="90" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="39" font-weight="700" letter-spacing="-1.2" fill="#FFFFFF">GeoGuard</text>
+<text x="36" y="135" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="400" letter-spacing="-0.25" fill="#E5E5E5">Whose left, the camera’s or the robot’s?</text>
+<text x="36" y="170" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="0" fill="#B8B8B8">Validate a model’s request before it becomes a robot command.</text>
+<g transform="translate(651 23)">
+<path d="M65 67l-60 24m60 -24l60 -24M185 67l60 24m-60 -24l-60 -24" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M85 75l-60 24m60 -24l60 -24M165 75l60 24m-60 -24l-60 -24" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M105 83l-60 24m60 -24l60 -24M145 83l60 24m-60 -24l-60 -24" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M125 91l-60 24m60 -24l60 -24M125 91l60 24m-60 -24l-60 -24" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M145 99l-60 24m60 -24l60 -24M105 99l60 24m-60 -24l-60 -24" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M165 107l-60 24m60 -24l60 -24M85 107l60 24m-60 -24l-60 -24" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M185 115l-60 24m60 -24l60 -24M65 115l60 24m-60 -24l-60 -24" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M125 12V91L238 136M125 91L12 136" fill="none" stroke="#B8B8B8" stroke-width="1.4" />
+<path d="M65 61l60 -24 60 24 -60 24Z M65 61v53l60 24 60 -24V61M125 85v53" fill="none" stroke="#E5E5E5" stroke-width="1.6" />
+<path d="M125 91L185 61V114L125 91" fill="none" stroke="#B8B8B8" stroke-width="1" stroke-dasharray="4 3"/>
+<path d="M125 91L185 61m-13 -1l13 1 -7 11" fill="none" stroke="#FFFFFF" stroke-width="2.5" />
+<circle cx="125" cy="91" r="3" fill="#FFFFFF" stroke="none"/>
+</g>
+<path d="M916 42l16 -16m-15 0h15v15" fill="none" stroke="#E5E5E5" stroke-width="2" />
+</svg>

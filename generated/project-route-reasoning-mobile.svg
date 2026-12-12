@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="252" viewBox="0 0 420 252" role="img">
+<title>Route Reasoning — Does this task need a second opinion?</title>
+<rect width="420" height="252" fill="#080808"/>
+<path d="M1 1H419V251H1Z" fill="#101010" stroke="#292929" stroke-width="2" />
+<text x="24" y="34" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="15" font-weight="400" letter-spacing="0" fill="#B8B8B8">04  /  Agent Skills</text>
+<text x="24" y="78" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-1.2" fill="#FFFFFF">Route Reasoning</text>
+<text x="24" y="116" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="-0.25" fill="#E5E5E5">Does this task need a second opinion?</text>
+<text x="24" y="153" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#B8B8B8">Pick a reasoning</text>
+<text x="24" y="177" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#B8B8B8">strategy for the task</text>
+<text x="24" y="201" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#B8B8B8">and an optional</text>
+<text x="24" y="225" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#B8B8B8">reviewer.</text>
+<g transform="translate(270 140) scale(.51)">
+<path d="M10 80H32L82 24H168L218 80H240" fill="none" stroke="#FFFFFF" stroke-width="2" />
+<circle cx="82" cy="24" r="6" fill="#101010" stroke="#B8B8B8"/>
+<circle cx="168" cy="24" r="6" fill="#101010" stroke="#B8B8B8"/>
+<path d="M10 80H32L82 80H168L218 80H240" fill="none" stroke="#B8B8B8" stroke-width="1" />
+<circle cx="82" cy="80" r="6" fill="#101010" stroke="#B8B8B8"/>
+<circle cx="168" cy="80" r="6" fill="#101010" stroke="#B8B8B8"/>
+<path d="M10 80H32L82 136H168L218 80H240" fill="none" stroke="#B8B8B8" stroke-width="1" />
+<circle cx="82" cy="136" r="6" fill="#101010" stroke="#B8B8B8"/>
+<circle cx="168" cy="136" r="6" fill="#101010" stroke="#B8B8B8"/>
+<circle cx="10" cy="80" r="5" fill="#FFFFFF" stroke="none"/>
+<circle cx="240" cy="80" r="5" fill="#FFFFFF" stroke="none"/>
+</g>
+<path d="M376 42l16 -16m-15 0h15v15" fill="none" stroke="#E5E5E5" stroke-width="2" />
+</svg>

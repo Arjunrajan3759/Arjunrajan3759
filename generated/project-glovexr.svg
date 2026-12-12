@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="206" viewBox="0 0 960 206" role="img">
+<title>GloveXR Diagnostics — Can two clocks agree on a gesture?</title>
+<rect width="960" height="206" fill="#080808"/>
+<path d="M1 1H959V205H1Z" fill="#101010" stroke="#292929" stroke-width="2" />
+<text x="36" y="41" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="17" font-weight="400" letter-spacing="0" fill="#B8B8B8">05  /  Python / USB / MCAP</text>
+<text x="36" y="90" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="39" font-weight="700" letter-spacing="-1.2" fill="#FFFFFF">GloveXR Diagnostics</text>
+<text x="36" y="135" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="400" letter-spacing="-0.25" fill="#E5E5E5">Can two clocks agree on a gesture?</text>
+<text x="36" y="170" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="0" fill="#B8B8B8">Estimate clock drift with simulated device timestamps.</text>
+<g transform="translate(651 23)">
+<path d="M5 20V140" fill="none" stroke="#383838" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M5 65v-36h18v36h21" fill="none" stroke="#FFFFFF" stroke-width="2" />
+<path d="M5 131v-36h18v36h24" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M5 65l0 30" fill="none" stroke="#B8B8B8" stroke-width="1" />
+<path d="M44 20V140" fill="none" stroke="#383838" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M44 65v-36h18v36h21" fill="none" stroke="#FFFFFF" stroke-width="2" />
+<path d="M47 131v-36h18v36h24" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M44 65l3 30" fill="none" stroke="#B8B8B8" stroke-width="1" />
+<path d="M83 20V140" fill="none" stroke="#383838" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M83 65v-36h18v36h21" fill="none" stroke="#FFFFFF" stroke-width="2" />
+<path d="M89 131v-36h18v36h24" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M83 65l6 30" fill="none" stroke="#B8B8B8" stroke-width="1" />
+<path d="M122 20V140" fill="none" stroke="#383838" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M122 65v-36h18v36h21" fill="none" stroke="#FFFFFF" stroke-width="2" />
+<path d="M131 131v-36h18v36h24" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M122 65l9 30" fill="none" stroke="#B8B8B8" stroke-width="1" />
+<path d="M161 20V140" fill="none" stroke="#383838" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M161 65v-36h18v36h21" fill="none" stroke="#FFFFFF" stroke-width="2" />
+<path d="M173 131v-36h18v36h24" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M161 65l12 30" fill="none" stroke="#B8B8B8" stroke-width="1" />
+<path d="M200 20V140" fill="none" stroke="#383838" stroke-width="1" stroke-dasharray="3 4"/>
+<path d="M200 65v-36h18v36h21" fill="none" stroke="#FFFFFF" stroke-width="2" />
+<path d="M215 131v-36h18v36h24" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M200 65l15 30" fill="none" stroke="#B8B8B8" stroke-width="1" />
+</g>
+<path d="M916 42l16 -16m-15 0h15v15" fill="none" stroke="#E5E5E5" stroke-width="2" />
+</svg>

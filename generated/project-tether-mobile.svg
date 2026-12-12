@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="252" viewBox="0 0 420 252" role="img">
+<title>Tether.AI — Close the app. Keep the conversation.</title>
+<rect width="420" height="252" fill="#080808"/>
+<path d="M1 1H419V251H1Z" fill="#101010" stroke="#292929" stroke-width="2" />
+<text x="24" y="34" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="15" font-weight="400" letter-spacing="0" fill="#B8B8B8">03  /  Go / Svelte / SQLite</text>
+<text x="24" y="78" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-1.2" fill="#FFFFFF">Tether.AI</text>
+<text x="24" y="116" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="-0.25" fill="#E5E5E5">Close the app. Keep the conversation.</text>
+<text x="24" y="153" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#B8B8B8">Chat with local models</text>
+<text x="24" y="177" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#B8B8B8">via Ollama. SQLite saves</text>
+<text x="24" y="201" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#B8B8B8">each thread.</text>
+<g transform="translate(270 140) scale(.51)">
+<circle cx="58" cy="80" r="52" fill="none" stroke="#383838"/>
+<circle cx="58" cy="80" r="43" fill="none" stroke="#B8B8B8"/>
+<circle cx="58" cy="80" r="34" fill="none" stroke="#383838"/>
+<circle cx="58" cy="80" r="6" fill="#FFFFFF" stroke="none"/>
+<circle cx="192" cy="80" r="52" fill="none" stroke="#383838"/>
+<circle cx="192" cy="80" r="43" fill="none" stroke="#B8B8B8"/>
+<circle cx="192" cy="80" r="34" fill="none" stroke="#383838"/>
+<circle cx="192" cy="80" r="6" fill="#FFFFFF" stroke="none"/>
+<path d="M58 80C98 -48 152 208 192 80" fill="none" stroke="#E5E5E5" stroke-width="1.4" />
+<path d="M58 80C98 -16 152 176 192 80" fill="none" stroke="#E5E5E5" stroke-width="1.4" />
+<path d="M58 80C98 16 152 144 192 80" fill="none" stroke="#E5E5E5" stroke-width="1.4" />
+<path d="M58 80C98 48 152 112 192 80" fill="none" stroke="#E5E5E5" stroke-width="1.4" />
+<path d="M58 80C98 80 152 80 192 80" fill="none" stroke="#E5E5E5" stroke-width="1.4" />
+<path d="M58 80C98 112 152 48 192 80" fill="none" stroke="#E5E5E5" stroke-width="1.4" />
+<path d="M58 80C98 144 152 16 192 80" fill="none" stroke="#E5E5E5" stroke-width="1.4" />
+<path d="M58 80C98 176 152 -16 192 80" fill="none" stroke="#E5E5E5" stroke-width="1.4" />
+<path d="M58 80C98 208 152 -48 192 80" fill="none" stroke="#E5E5E5" stroke-width="1.4" />
+</g>
+<path d="M376 42l16 -16m-15 0h15v15" fill="none" stroke="#E5E5E5" stroke-width="2" />
+</svg>

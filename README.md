@@ -1,114 +1,62 @@
-<<<<<<< HEAD
-<p align="center">
-  <img src="generated/hero.svg" width="100%" alt="Arjun Karuthirumarajan — AI · Accelerators · Robotics"/>
-</p>
+<picture>
+  <source media="(max-width: 767px)" srcset="generated/hero-mobile.svg">
+  <img width="100%" src="generated/hero.svg" alt="Arjun Karuthirumarajan — AI systems, accelerators and robotics. From neural networks to the silicon beneath them.">
+</picture>
 
-<p align="center">
-  <sub><strong>Quick links:</strong>
-  <a href="https://github.com/Arjunrajan3759">GitHub</a> ·
-  <a href="mailto:rajanarjun445@gmail.com">Email</a> ·
-  <a href="https://github.com/Arjunrajan3759?tab=repositories">All repositories</a>
-  </sub>
-</p>
+**What happens between a neural network making a decision and a motor turning?**
 
-<p align="center">
-  <sub><strong>Jump to:</strong>
-  <a href="#about">About</a> ·
-  <a href="#focus">Focus</a> ·
-  <a href="#featured">Featured</a> ·
-  <a href="#stack">Stack</a> ·
-  <a href="#telemetry">Telemetry</a>
-  </sub>
-</p>
+I build small systems to follow that path, from how a model reasons to how a robot interprets “left.”
 
-<a id="about"></a>
-## <samp>❯ cat about.md</samp>
+## Selected Work
 
-I build at the intersection of **models**, **accelerators**, and **physical agents**.  
-Work spans local LLM systems, hardware-aware inference constraints, and robotics control / safety layers.
+<a href="https://github.com/Arjunrajan3759/GeoGuard_Harness"><picture>
+  <source media="(max-width: 767px)" srcset="generated/project-geoguard-mobile.svg">
+  <img width="100%" src="generated/project-geoguard.svg" alt="GeoGuard. Whose left, the camera’s or the robot’s? Validate a model’s request before it becomes a robot command.">
+</picture></a>
 
-Every project is expected to be runnable, measurable, and honest about what it does not yet do.
+<a href="https://github.com/Arjunrajan3759/Noise-characterization-of-generative-engines"><picture>
+  <source media="(max-width: 767px)" srcset="generated/project-noise-mobile.svg">
+  <img width="100%" src="generated/project-noise.svg" alt="Noise Characterization. Ask twice. Do the citations change? Track answer and citation drift on a fixed fictional corpus.">
+</picture></a>
 
-```yaml
-# ~/.config/arjun.yml
-now:
-  - local LLM orchestration & agent reasoning
-  - noise characterization of generative engines
-  - geometry & safety harnesses for robotics agents
-  - micro-ROS motor control & real-time loops
-interests: [AI systems, AI Accelerators & MLSoCs, Robotics]
-open_to: collaboration · research · engineering roles
-```
+<a href="https://github.com/Arjunrajan3759/Tether.AI"><picture>
+  <source media="(max-width: 767px)" srcset="generated/project-tether-mobile.svg">
+  <img width="100%" src="generated/project-tether.svg" alt="Tether.AI. Close the app. Keep the conversation. Chat with local models via Ollama. SQLite saves each thread.">
+</picture></a>
 
-<a id="focus"></a>
-## <samp>❯ ls ~/focus</samp>
+<a href="https://github.com/Arjunrajan3759/Route-Reasoning"><picture>
+  <source media="(max-width: 767px)" srcset="generated/project-route-reasoning-mobile.svg">
+  <img width="100%" src="generated/project-route-reasoning.svg" alt="Route Reasoning. Does this task need a second opinion? Pick a reasoning strategy for the task and an optional reviewer.">
+</picture></a>
 
-**AI** — local LLM orchestration · agent reasoning · noise characterization  
-**AI Accelerators & MLSoCs** — hardware-aware optimization · on-device constraints  
-**Robotics** — geometry/safety harnesses · micro-ROS · motor control loops
+<a href="https://github.com/Arjunrajan3759/XR_HW_Diagnostic_Toolkit"><picture>
+  <source media="(max-width: 767px)" srcset="generated/project-glovexr-mobile.svg">
+  <img width="100%" src="generated/project-glovexr.svg" alt="GloveXR Diagnostics. Can two clocks agree on a gesture? Estimate clock drift with simulated device timestamps.">
+</picture></a>
 
-<a id="featured"></a>
-## <samp>❯ ls ~/featured</samp>
+[Explore all repositories ↗](https://github.com/Arjunrajan3759?tab=repositories)
 
-<p align="center">
-  <img src="generated/cards.svg" width="90%" alt="Featured projects"/>
-</p>
+## On the Workbench
 
-| domain | repo | signal |
-|--------|------|--------|
-| AI | [Tether.AI](https://github.com/Arjunrajan3759/Tether.AI) | Hot-swap local LLMs · zero cloud |
-| AI | [Route-Reasoning](https://github.com/Arjunrajan3759/Route-Reasoning) | Agent reasoning skill |
-| AI | [Noise-characterization...](https://github.com/Arjunrajan3759/Noise-characterization-of-generative-engines) | Drift harness across engines |
-| Robotics | [GeoGuard_Harness](https://github.com/Arjunrajan3759/GeoGuard_Harness) | Deterministic geometry & safety |
-| Robotics | [ROS-compatible-motor-controller](https://github.com/Arjunrajan3759/ROS-compatible-motor-controller) | micro-ROS node + PID |
-| Tooling | [GEMMA-CLI](https://github.com/Arjunrajan3759/GEMMA-CLI) | Coding CLI on Gemma |
+What costs more energy, multiplying two numbers or fetching them from memory? I’m exploring how FPGA accelerators and MLSoCs can keep neural network weights close to the arithmetic units during on-device inference.
 
-<a id="stack"></a>
-## <samp>❯ which --all</samp>
+## Engineering Toolkit
 
-`Python` · `Go` · `ROS 2 / micro-ROS` · `C` · local LLM tooling
+**Software** &nbsp; Python · Go · C · SQLite<br>
+**AI** &nbsp; Ollama · local LLMs · agent skills<br>
+**Robotics** &nbsp; ROS 2 · micro-ROS
 
-<a id="telemetry"></a>
-## <samp>❯ gh telemetry</samp>
+<details>
+<summary>Activity · GitHub contributions</summary>
 
-<p align="center">
-  <img src="generated/stats.svg" width="70%" alt="Telemetry"/>
-</p>
+<a href="https://github.com/Arjunrajan3759"><img width="432" src="generated/stats.svg" alt="GitHub contribution calendar for 26 weeks. Brighter dots indicate higher activity."></a>
 
-<br>
-<p align="center">
-  <img src="generated/footer.svg" width="50%" alt="exit 0"/>
-</p>
-=======
-# Arjun Karuthirumarajan
+</details>
 
-**AI systems · Hardware-aware ML · Robotics**
+## Connect
 
-Building at the intersection of models, accelerators, and physical agents.
+Moving inference onto a robot? I’d love to hear what surprised you along the way.
 
----
+[LinkedIn](https://www.linkedin.com/in/arjun-k-rajan-077101321/) &nbsp; · &nbsp; [X](https://x.com/ArjunKar3759) &nbsp; · &nbsp; [Email](mailto:rajanarjun445@gmail.com)
 
-## Focus Areas
-
-### AI
-- Local LLM orchestration, agent reasoning, noise characterization of generative engines
-- Key work: [Tether.AI](https://github.com/Arjunrajan3759/Tether.AI) · [Route-Reasoning](https://github.com/Arjunrajan3759/Route-Reasoning) · [Noise-characterization...](https://github.com/Arjunrajan3759/Noise-characterization-of-generative-engines)
-
-### AI Accelerators & MLSoCs
-- Hardware-aware optimization, on-device inference constraints, MLSoC pipelines
-
-
-### Robotics
-- Geometry/safety harnesses, micro-ROS nodes, motor control loops
-- Key work: [GeoGuard_Harness](https://github.com/Arjunrajan3759/GeoGuard_Harness) · [ROS-compatible-motor-controller](https://github.com/Arjunrajan3759/ROS-compatible-motor-controller)
-
----
-
-## Stack (selected)
-Python · Go · ROS 2 / micro-ROS · C · local LLM tooling
-
----
-
-## Contact
-[GitHub](https://github.com/Arjunrajan3759) · [X](https://x.com/ArjunKar3759) . [LinkedIn](https://www.linkedin.com/in/arjun-k-rajan-077101321/)
->>>>>>> 2e263b755acf2ebce01470388256a2d7d80404fd
+<img width="100%" src="generated/footer.svg" alt="">
