@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="440" viewBox="0 0 600 440">
+  <rect width="600" height="440" fill="#0A0A0A"/>
+  
+  <g transform="translate(0, 0)">
+    <rect width="580" height="60" rx="6" fill="#0A0A0A" stroke="#8B7355" stroke-width="1"/>
+    <text x="16" y="28" font-family="JetBrains Mono, monospace" font-size="16" fill="#C9A227" font-weight="600">Tether.AI</text>
+    <text x="16" y="48" font-family="JetBrains Mono, monospace" font-size="12" fill="#E8E0D0">Hot-swap local LLMs · zero cloud</text>
+    <text x="520" y="35" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="11" fill="#8B7355">AI</text>
+  </g>
+
+  <g transform="translate(0, 70)">
+    <rect width="580" height="60" rx="6" fill="#0A0A0A" stroke="#8B7355" stroke-width="1"/>
+    <text x="16" y="28" font-family="JetBrains Mono, monospace" font-size="16" fill="#C9A227" font-weight="600">Route-Reasoning</text>
+    <text x="16" y="48" font-family="JetBrains Mono, monospace" font-size="12" fill="#E8E0D0">Agent reasoning skill</text>
+    <text x="520" y="35" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="11" fill="#8B7355">AI</text>
+  </g>
+
+  <g transform="translate(0, 140)">
+    <rect width="580" height="60" rx="6" fill="#0A0A0A" stroke="#8B7355" stroke-width="1"/>
+    <text x="16" y="28" font-family="JetBrains Mono, monospace" font-size="16" fill="#C9A227" font-weight="600">Noise-characterization</text>
+    <text x="16" y="48" font-family="JetBrains Mono, monospace" font-size="12" fill="#E8E0D0">Answer + citation drift harness</text>
+    <text x="520" y="35" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="11" fill="#8B7355">AI</text>
+  </g>
+
+  <g transform="translate(0, 210)">
+    <rect width="580" height="60" rx="6" fill="#0A0A0A" stroke="#8B7355" stroke-width="1"/>
+    <text x="16" y="28" font-family="JetBrains Mono, monospace" font-size="16" fill="#C9A227" font-weight="600">GeoGuard_Harness</text>
+    <text x="16" y="48" font-family="JetBrains Mono, monospace" font-size="12" fill="#E8E0D0">Geometry &amp; safety for robotics agents</text>
+    <text x="520" y="35" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="11" fill="#8B7355">Robotics</text>
+  </g>
+
+  <g transform="translate(0, 280)">
+    <rect width="580" height="60" rx="6" fill="#0A0A0A" stroke="#8B7355" stroke-width="1"/>
+    <text x="16" y="28" font-family="JetBrains Mono, monospace" font-size="16" fill="#C9A227" font-weight="600">ROS-motor-controller</text>
+    <text x="16" y="48" font-family="JetBrains Mono, monospace" font-size="12" fill="#E8E0D0">micro-ROS · PWM · PID · encoders</text>
+    <text x="520" y="35" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="11" fill="#8B7355">Robotics</text>
+  </g>
+
+  <g transform="translate(0, 350)">
+    <rect width="580" height="60" rx="6" fill="#0A0A0A" stroke="#8B7355" stroke-width="1"/>
+    <text x="16" y="28" font-family="JetBrains Mono, monospace" font-size="16" fill="#C9A227" font-weight="600">GEMMA-CLI</text>
+    <text x="16" y="48" font-family="JetBrains Mono, monospace" font-size="12" fill="#E8E0D0">Coding CLI on Gemma models</text>
+    <text x="520" y="35" text-anchor="end" font-family="JetBrains Mono, monospace" font-size="11" fill="#8B7355">Tooling</text>
+  </g>
+</svg>
