@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="206" viewBox="0 0 960 206" role="img">
+<title>SDN Traffic Management — What if the shortest path slows down?</title>
+<rect width="960" height="206" fill="#080808"/>
+<path d="M1 1H959V205H1Z" fill="#101010" stroke="#292929" stroke-width="2" />
+<text x="36" y="41" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="17" font-weight="400" letter-spacing="0" fill="#B8B8B8">08  /  Mininet / OpenFlow / Python</text>
+<text x="36" y="90" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="39" font-weight="700" letter-spacing="-1.2" fill="#FFFFFF">SDN Traffic Management</text>
+<text x="36" y="135" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="400" letter-spacing="-0.25" fill="#E5E5E5">What if the shortest path slows down?</text>
+<text x="36" y="170" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="0" fill="#B8B8B8">Emulate three switches and reroute traffic around congestion.</text>
+<g transform="translate(651 23)">
+<path d="M19 53H231" fill="none" stroke="#FFFFFF" stroke-width="2" />
+<path d="M62 53L125 119 188 53" fill="none" stroke="#B8B8B8" stroke-width="1.5" />
+<path d="M5 42h28v22h-28ZM19 64v6m-9 0h18" fill="#101010" stroke="#B8B8B8" stroke-width="1.5" />
+<path d="M217 42h28v22h-28ZM231 64v6m-9 0h18" fill="#101010" stroke="#B8B8B8" stroke-width="1.5" />
+<path d="M45 41h34v24h-34Z" fill="#101010" stroke="#E5E5E5" stroke-width="1.5" />
+<path d="M52 49h20l-4 -4M72 57h-20l4 4" fill="none" stroke="#E5E5E5" stroke-width="1.5" />
+<path d="M171 41h34v24h-34Z" fill="#101010" stroke="#E5E5E5" stroke-width="1.5" />
+<path d="M178 49h20l-4 -4M198 57h-20l4 4" fill="none" stroke="#E5E5E5" stroke-width="1.5" />
+<path d="M108 107h34v24h-34Z" fill="#101010" stroke="#E5E5E5" stroke-width="1.5" />
+<path d="M115 115h20l-4 -4M135 123h-20l4 4" fill="none" stroke="#E5E5E5" stroke-width="1.5" />
+<path d="M103 50h8v6h-8Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1" />
+<path d="M119 50h8v6h-8Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1" />
+<path d="M135 50h8v6h-8Z" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="1" />
+<circle cx="94" cy="86" r="3" fill="#101010" stroke="#B8B8B8"/>
+<circle cx="156" cy="86" r="3" fill="#101010" stroke="#B8B8B8"/>
+</g>
+<path d="M916 42l16 -16m-15 0h15v15" fill="none" stroke="#E5E5E5" stroke-width="2" />
+</svg>

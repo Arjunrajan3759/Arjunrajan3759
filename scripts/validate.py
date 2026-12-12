@@ -12,7 +12,17 @@ def validate():
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
     if re.search(r"^(<<<<<<<|=======|>>>>>>>)", readme, re.MULTILINE):
         raise ValueError("Unresolved README conflict")
-    for project in PROJECTS:
+    work = readme.split("## Selected Work", 1)[-1].split("[Explore all repositories", 1)[0]
+    links = re.findall(r'<a href="([^"]+)">', work)
+    expected = [f"https://github.com/{USER}/{p.repo}" for p in PROJECTS]
+    if links != expected or len(set(links)) != len(PROJECTS):
+        raise ValueError("Selected Work must link to each project once in metadata order")
+    for index, project in enumerate(PROJECTS, 1):
+        for suffix in ("", "-mobile"):
+            file = OUT / f"project-{project.key}{suffix}.svg"
+            metadata = ElementTree.parse(file).findtext("{*}text")
+            if metadata != f"{index:02}  /  {project.tools}":
+                raise ValueError(f"Unexpected index or tools in {file.name}")
         link = f"https://github.com/{USER}/{project.repo}"
         card = readme.split(f'<a href="{link}">', 1)[-1].split("</a>", 1)[0]
         if (readme.count(f'href="{link}"') != 1 or

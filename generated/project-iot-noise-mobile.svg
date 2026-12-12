@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="252" viewBox="0 0 420 252" role="img">
+<title>IoT-Based Noise Monitoring — What can a machine’s sound reveal?</title>
+<rect width="420" height="252" fill="#080808"/>
+<path d="M1 1H419V251H1Z" fill="#101010" stroke="#292929" stroke-width="2" />
+<text x="24" y="34" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="15" font-weight="400" letter-spacing="0" fill="#B8B8B8">09  /  ESP32 / FFT / DSP</text>
+<text textLength="372" lengthAdjust="spacingAndGlyphs" x="24" y="78" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" letter-spacing="-1.2" fill="#FFFFFF">IoT-Based Noise Monitoring</text>
+<text x="24" y="116" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="-0.25" fill="#E5E5E5">What can a machine’s sound reveal?</text>
+<text x="24" y="153" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#B8B8B8">A dashboard uses a</text>
+<text x="24" y="177" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#B8B8B8">256-point FFT to analyze</text>
+<text x="24" y="201" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="0" fill="#B8B8B8">ESP32 audio.</text>
+<g transform="translate(270 140) scale(.51)">
+<path d="M4 30H246" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M4 55H246" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M4 80H246" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M4 105H246" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M4 130H246" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M10 20V136" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M25 20V136" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M40 20V136" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M55 20V136" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M70 20V136" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M85 20V136" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M100 20V136" fill="none" stroke="#292929" stroke-width="1" />
+<path d="M0,80.0 1,80.0 2,80.1 3,80.2 4,80.3 5,80.7 6,80.8 7,79.7 8,77.9 9,77.4 10,78.3 11,78.4 12,77.0 13,77.6 14,82.4 15,87.9 16,88.2 17,84.4 18,83.0 19,85.2 20,83.0 21,72.6 22,62.9 23,64.4 24,73.4 25,77.2 26,74.5 27,78.7 28,94.9 29,108.0 30,102.8 31,86.9 32,80.0 33,83.0 34,77.2 35,56.5 36,42.0 37,52.6 38,75.8 39,85.7 40,82.1 41,88.4 42,111.0 43,124.4 44,108.0 45,78.7 46,66.9 47,71.7 48,66.4 49,44.6 50,34.4 51,55.8 52,88.5 53,100.4 54,93.8 55,96.8 56,115.3 57,121.4 58,97.2 59,64.8 60,54.7 61,63.2 62,63.0 63,49.2 64,47.1 65,70.9 66,99.5 67,106.4 68,96.6 69,94.3 70,103.2 71,102.5 72,82.0 73,60.0 74,56.7 75,66.5 76,70.2 77,65.3 78,67.3 79,82.3 80,96.6 81,97.1 82,88.8 83,85.2 84,87.3 85,85.5 86,76.6 87,69.2 88,70.3 89,75.7 90,78.2 91,77.5 92,78.6 93,82.2 94,84.7 95,83.6 96,81.2 97,80.2 98,80.4 99,80.1 100,79.5 101,79.3 102,79.7 103,80.0 104,80.0 105,80.0" fill="none" stroke="#FFFFFF" stroke-width="1.7" />
+<path d="M109 80h18l-6 -6m6 6 -6 6" fill="none" stroke="#B8B8B8" stroke-width="1.6" />
+<path d="M141 18V135" fill="none" stroke="#B8B8B8" stroke-width="1" stroke-dasharray="3 5"/>
+<path d="M193 18V135" fill="none" stroke="#B8B8B8" stroke-width="1" stroke-dasharray="3 5"/>
+<path d="M135 130v-24" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M139 130v-49" fill="none" stroke="#FFFFFF" stroke-width="2" />
+<path d="M143 130v-25" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M147 130v-21" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M151 130v-29" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M155 130v-59" fill="none" stroke="#FFFFFF" stroke-width="2" />
+<path d="M159 130v-111" fill="none" stroke="#FFFFFF" stroke-width="2" />
+<path d="M163 130v-57" fill="none" stroke="#FFFFFF" stroke-width="2" />
+<path d="M167 130v-33" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M171 130v-16" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M175 130v-24" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M179 130v-36" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M183 130v-70" fill="none" stroke="#FFFFFF" stroke-width="2" />
+<path d="M187 130v-38" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M191 130v-21" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M195 130v-19" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M199 130v-23" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M203 130v-52" fill="none" stroke="#FFFFFF" stroke-width="2" />
+<path d="M207 130v-85" fill="none" stroke="#FFFFFF" stroke-width="2" />
+<path d="M211 130v-52" fill="none" stroke="#FFFFFF" stroke-width="2" />
+<path d="M215 130v-22" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M219 130v-20" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M223 130v-14" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M227 130v-23" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M231 130v-39" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M235 130v-21" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M239 130v-18" fill="none" stroke="#B8B8B8" stroke-width="2" />
+<path d="M243 130v-9" fill="none" stroke="#B8B8B8" stroke-width="2" />
+</g>
+<path d="M376 42l16 -16m-15 0h15v15" fill="none" stroke="#E5E5E5" stroke-width="2" />
+</svg>

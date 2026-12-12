@@ -17,14 +17,6 @@ class Project(NamedTuple):
 
 
 PROJECTS = [
-    Project("geoguard", "GeoGuard_Harness", "GeoGuard",
-            "Whose left, the camera’s or the robot’s?",
-            "Validate a model’s request before it becomes a robot command.",
-            "Go / Robotics"),
-    Project("noise", "Noise-characterization-of-generative-engines", "Noise Characterization",
-            "Ask twice. Do the citations change?",
-            "Track answer and citation drift on a fixed fictional corpus.",
-            "Python / Evaluation"),
     Project("tether", "Tether.AI", "Tether.AI",
             "Close the app. Keep the conversation.",
             "Chat with local models via Ollama. SQLite saves each thread.",
@@ -33,10 +25,34 @@ PROJECTS = [
             "Does this task need a second opinion?",
             "Pick a reasoning strategy for the task and an optional reviewer.",
             "Agent Skills"),
+    Project("gemma-cli", "GEMMA-CLI", "GEMMA-CLI",
+            "Can a terminal review its own code?",
+            "Gemma plans tasks, writes code and retries after test feedback.",
+            "Python / Gemma / NVIDIA NIM"),
+    Project("motor-driver", "ROS-compatible-motor-controller", "ROS-Compatible Motor Driver",
+            "How does a wheel hold its speed?",
+            "A PCB design for PWM motor control with encoder feedback.",
+            "micro-ROS / PCB Design / PID"),
+    Project("noise", "Noise-characterization-of-generative-engines", "Noise Characterization",
+            "Ask twice. Do the citations change?",
+            "Track answer and citation drift on a fixed fictional corpus.",
+            "Python / Evaluation"),
+    Project("geoguard", "GeoGuard_Harness", "GeoGuard",
+            "Whose left, the camera’s or the robot’s?",
+            "Validate a model’s request before it becomes a robot command.",
+            "Go / Robotics"),
     Project("glovexr", "XR_HW_Diagnostic_Toolkit", "GloveXR Diagnostics",
             "Can two clocks agree on a gesture?",
             "Estimate clock drift with simulated device timestamps.",
             "Python / USB / MCAP"),
+    Project("sdn", "SDN-enabled-Network-Traffic-Management", "SDN Traffic Management",
+            "What if the shortest path slows down?",
+            "Emulate three switches and reroute traffic around congestion.",
+            "Mininet / OpenFlow / Python"),
+    Project("iot-noise", "IoT-Based-Noise-Level-Monitoring-System", "IoT-Based Noise Monitoring",
+            "What can a machine’s sound reveal?",
+            "A dashboard uses a 256-point FFT to analyze ESP32 audio.",
+            "ESP32 / FFT / DSP"),
 ]
 
 
@@ -97,7 +113,78 @@ def clocks():
     return drawing
 
 
-DRAW = {"geoguard": coordinates, "noise": waves, "route-reasoning": graph,
+def pipeline():
+    # A terminal feeds four stages, with a return path from review to writing.
+    drawing = path("M12 18H146V96H12Z M12 36H146", GREY, 1.4)
+    for x in (21, 29, 37):
+        drawing += dot(x, 27, 1.7, GREY)
+    drawing += path("M26 51l7 6 -7 6M41 57h33M51 69h51M51 81h20", WHITE, 2)
+    drawing += path("M79 76h5v10h-5Z", WHITE, 1, WHITE)
+    drawing += path("M146 57H228V121H33V96", GREY, 1.6)
+    drawing += path("M63 121v23H209v-23", GREY, 1.4)
+    drawing += path("M203 139l6 -7 6 7", WHITE, 2)
+    for x in (63, 112, 160, 209):
+        drawing += dot(x, 121, 8, INK, PALE)
+    return drawing + dot(209, 121, 4) + dot(63, 121, 4)
+
+
+def motor():
+    # PWM runs to the rotor above the board. Encoder ticks return below.
+    drawing = path("M76 53V25h14v-12h9v12h14v-12h9v12h14v-12h9v12h49v17",
+                   PALE, 1.6)
+    drawing += path("M194 115v25H74v-24m-5 7 5 -7 5 7", GREY, 1.6)
+    drawing += path("M9 78l65 -31 65 31v7l-65 31 -65 -31Z M9 78l65 31 65 -31M74 109v7",
+                    PALE, 1.5, INK)
+    for i in range(-2, 3):
+        drawing += path(f"M{74+i*8} 78l-26 -13m26 13 26 13", GREY)
+        drawing += path(f"M{74+i*8} 78l26 -13m-26 13 -26 13", GREY)
+    drawing += path("M44 75l30 -14 30 14v6L74 95 44 81Z M44 75l30 14 30 -14",
+                    PALE, 1.4, INK)
+    drawing += path("M139 78H157", WHITE, 2)
+    for r in (37, 28, 10):
+        drawing += dot(194, 78, r, "none", PALE)
+    for angle in range(0, 360, 15):
+        drawing += group(f"rotate({angle} 194 78)", path("M194 41v5", GREY, 1.5))
+    return drawing + dot(194, 78, 4) + dot(194, 140)
+
+
+def network():
+    # Default Mininet topology: h1—s1—s2—h2, with s3 on the bypass.
+    drawing = path("M19 53H231", WHITE, 2)
+    drawing += path("M62 53L125 119 188 53", GREY, 1.5)
+    for x in (19, 231):
+        drawing += path(f"M{x-14} 42h28v22h-28ZM{x} 64v6m-9 0h18", GREY, 1.5, INK)
+    for x, y in ((62, 53), (188, 53), (125, 119)):
+        drawing += path(f"M{x-17} {y-12}h34v24h-34Z", PALE, 1.5, INK)
+        drawing += path(f"M{x-10} {y-4}h20l-4 -4M{x+10} {y+4}h-20l4 4", PALE, 1.5)
+    for x in (103, 119, 135):
+        drawing += path(f"M{x} 50h8v6h-8Z", WHITE, 1, WHITE)
+    return drawing + dot(94, 86, 3, INK, GREY) + dot(156, 86, 3, INK, GREY)
+
+
+def spectrum():
+    drawing = "".join(path(f"M4 {y}H246", BORDER) for y in range(30, 141, 25))
+    for x in range(10, 101, 15):
+        drawing += path(f"M{x} 20V136", BORDER)
+    samples = []
+    for x in range(106):
+        envelope = sin(x/33.4)**2
+        y = 80 + envelope * (33*sin(x*.48) + 16*sin(x*1.35))
+        samples.append(f"{x},{y:.1f}")
+    drawing += path("M" + " ".join(samples), WHITE, 1.7)
+    drawing += path("M109 80h18l-6 -6m6 6 -6 6", GREY, 1.6)
+    for x in (141, 193):
+        drawing += path(f"M{x} 18V135", GREY, 1, attrs='stroke-dasharray="3 5"')
+    for i in range(28):
+        peak = max(height / (1 + (i-center)**2)
+                   for center, height in ((1, 36), (6, 100), (12, 58), (18, 79), (24, 28)))
+        height = round(peak + 6 + 7*sin(i*1.4)**2)
+        drawing += path(f"M{135+i*4} 130v-{height}", WHITE if height > 40 else GREY, 2)
+    return drawing
+
+
+DRAW = {"gemma-cli": pipeline, "motor-driver": motor, "sdn": network, "iot-noise": spectrum,
+        "geoguard": coordinates, "noise": waves, "route-reasoning": graph,
         "tether": tether, "glovexr": clocks}
 
 
@@ -106,7 +193,12 @@ def card(index, p, phone):
     x = INSET if phone else PAD
     body = path(f"M1 1H{w-1}V{h-1}H1Z", BORDER, 2, INK)
     body += label(x, 34 if phone else 41, f"{index:02}  /  {p.tools}", 15 if phone else 17, GREY, mono=True)
-    body += label(x, 78 if phone else 90, p.title, 30 if phone else 39, WHITE, 700, -1.2)
+    title = label(x, 78 if phone else 90, p.title, 30 if phone else 39, WHITE, 700, -1.2)
+    if phone and p.key in {"motor-driver", "iot-noise"}:
+        # Keep long titles inside the original insets across fallback fonts.
+        fit = f'textLength="{w-2*x}" lengthAdjust="spacingAndGlyphs"'
+        title = title.replace("<text ", f"<text {fit} ")
+    body += title
     body += label(x, 116 if phone else 135, p.hook, 18 if phone else 24, PALE, 400, -.25)
     if phone:
         for i, line in enumerate(wrap(p.detail, 24)):

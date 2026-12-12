@@ -2,7 +2,7 @@
 <title>GeoGuard — Whose left, the camera’s or the robot’s?</title>
 <rect width="960" height="206" fill="#080808"/>
 <path d="M1 1H959V205H1Z" fill="#101010" stroke="#292929" stroke-width="2" />
-<text x="36" y="41" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="17" font-weight="400" letter-spacing="0" fill="#B8B8B8">01  /  Go / Robotics</text>
+<text x="36" y="41" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="17" font-weight="400" letter-spacing="0" fill="#B8B8B8">06  /  Go / Robotics</text>
 <text x="36" y="90" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="39" font-weight="700" letter-spacing="-1.2" fill="#FFFFFF">GeoGuard</text>
 <text x="36" y="135" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="24" font-weight="400" letter-spacing="-0.25" fill="#E5E5E5">Whose left, the camera’s or the robot’s?</text>
 <text x="36" y="170" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="0" fill="#B8B8B8">Validate a model’s request before it becomes a robot command.</text>
