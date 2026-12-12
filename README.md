@@ -14,7 +14,7 @@ Building at the intersection of models, accelerators, and physical agents.
 
 ### AI Accelerators & MLSoCs
 - Hardware-aware optimization, on-device inference constraints, MLSoC pipelines
-- (Add specific projects / notes here as they land)
+
 
 ### Robotics
 - Geometry/safety harnesses, micro-ROS nodes, motor control loops
@@ -28,4 +28,4 @@ Python · Go · ROS 2 / micro-ROS · C · local LLM tooling
 ---
 
 ## Contact
-[GitHub](https://github.com/Arjunrajan3759) · (add email / LinkedIn / X if desired)
+[GitHub](https://github.com/Arjunrajan3759) [X](https://x.com/ArjunKar3759) [LinkedIn](https://www.linkedin.com/in/arjun-k-rajan-077101321/)
