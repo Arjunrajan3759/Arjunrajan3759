@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="432" height="162" viewBox="0 0 432 162" role="img">
-<title>Public contribution calendar, 2026-06-14 to 2026-12-12</title>
+<title>Public contribution calendar, 2026-06-21 to 2026-12-13</title>
 <rect width="432" height="162" fill="#080808"/>
-<text x="12" y="26" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="15" font-weight="400" letter-spacing="0" fill="#E5E5E5">2026-06-14  —  2026-12-12</text>
+<text x="12" y="26" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="15" font-weight="400" letter-spacing="0" fill="#E5E5E5">2026-06-21  —  2026-12-13</text>
 <circle cx="351" cy="21" r="5.7" fill="#292929" stroke="none"/>
 <g opacity=".58"><circle cx="367" cy="21" r="5.7" fill="#B8B8B8" stroke="none"/>
 </g><circle cx="383" cy="21" r="5.7" fill="#B8B8B8" stroke="none"/>
@@ -46,14 +46,14 @@
 <circle cx="96" cy="65" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="96" cy="81" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="96" cy="97" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="96" cy="113" r="5.7" fill="#292929" stroke="none"/>
+<circle cx="96" cy="113" r="5.7" fill="#E5E5E5" stroke="none"/>
 <circle cx="96" cy="129" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="96" cy="145" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="112" cy="49" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="112" cy="65" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="112" cy="81" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="112" cy="97" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="112" cy="113" r="5.7" fill="#E5E5E5" stroke="none"/>
+<circle cx="112" cy="113" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="112" cy="129" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="112" cy="145" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="128" cy="49" r="5.7" fill="#292929" stroke="none"/>
@@ -110,46 +110,46 @@
 <circle cx="240" cy="81" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="240" cy="97" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="240" cy="113" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="240" cy="129" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="240" cy="145" r="5.7" fill="#292929" stroke="none"/>
+<g opacity=".58"><circle cx="240" cy="129" r="5.7" fill="#B8B8B8" stroke="none"/>
+</g><circle cx="240" cy="145" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="256" cy="49" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="256" cy="65" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="256" cy="81" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="256" cy="97" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="256" cy="113" r="5.7" fill="#292929" stroke="none"/>
-<g opacity=".58"><circle cx="256" cy="129" r="5.7" fill="#B8B8B8" stroke="none"/>
-</g><circle cx="256" cy="145" r="5.7" fill="#292929" stroke="none"/>
+<circle cx="256" cy="129" r="5.7" fill="#292929" stroke="none"/>
+<circle cx="256" cy="145" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="272" cy="49" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="272" cy="65" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="272" cy="81" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="272" cy="97" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="272" cy="113" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="272" cy="129" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="272" cy="145" r="5.7" fill="#292929" stroke="none"/>
+<g opacity=".58"><circle cx="272" cy="129" r="5.7" fill="#B8B8B8" stroke="none"/>
+</g><circle cx="272" cy="145" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="288" cy="49" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="288" cy="65" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="288" cy="81" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="288" cy="97" r="5.7" fill="#292929" stroke="none"/>
+<g opacity=".58"><circle cx="288" cy="81" r="5.7" fill="#B8B8B8" stroke="none"/>
+</g><circle cx="288" cy="97" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="288" cy="113" r="5.7" fill="#292929" stroke="none"/>
-<g opacity=".58"><circle cx="288" cy="129" r="5.7" fill="#B8B8B8" stroke="none"/>
-</g><circle cx="288" cy="145" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="304" cy="49" r="5.7" fill="#292929" stroke="none"/>
+<circle cx="288" cy="129" r="5.7" fill="#292929" stroke="none"/>
+<g opacity=".58"><circle cx="288" cy="145" r="5.7" fill="#B8B8B8" stroke="none"/>
+</g><circle cx="304" cy="49" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="304" cy="65" r="5.7" fill="#292929" stroke="none"/>
-<g opacity=".58"><circle cx="304" cy="81" r="5.7" fill="#B8B8B8" stroke="none"/>
-</g><circle cx="304" cy="97" r="5.7" fill="#292929" stroke="none"/>
+<circle cx="304" cy="81" r="5.7" fill="#292929" stroke="none"/>
+<circle cx="304" cy="97" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="304" cy="113" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="304" cy="129" r="5.7" fill="#292929" stroke="none"/>
-<g opacity=".58"><circle cx="304" cy="145" r="5.7" fill="#B8B8B8" stroke="none"/>
-</g><circle cx="320" cy="49" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="320" cy="65" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="320" cy="81" r="5.7" fill="#292929" stroke="none"/>
+<circle cx="304" cy="145" r="5.7" fill="#292929" stroke="none"/>
+<g opacity=".58"><circle cx="320" cy="49" r="5.7" fill="#B8B8B8" stroke="none"/>
+</g><g opacity=".58"><circle cx="320" cy="65" r="5.7" fill="#B8B8B8" stroke="none"/>
+</g><circle cx="320" cy="81" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="320" cy="97" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="320" cy="113" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="320" cy="129" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="320" cy="145" r="5.7" fill="#292929" stroke="none"/>
-<g opacity=".58"><circle cx="336" cy="49" r="5.7" fill="#B8B8B8" stroke="none"/>
-</g><g opacity=".58"><circle cx="336" cy="65" r="5.7" fill="#B8B8B8" stroke="none"/>
-</g><circle cx="336" cy="81" r="5.7" fill="#292929" stroke="none"/>
+<circle cx="336" cy="49" r="5.7" fill="#292929" stroke="none"/>
+<circle cx="336" cy="65" r="5.7" fill="#292929" stroke="none"/>
+<circle cx="336" cy="81" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="336" cy="97" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="336" cy="113" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="336" cy="129" r="5.7" fill="#292929" stroke="none"/>
@@ -174,19 +174,13 @@
 <circle cx="384" cy="97" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="384" cy="113" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="384" cy="129" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="384" cy="145" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="400" cy="49" r="5.7" fill="#292929" stroke="none"/>
+<circle cx="384" cy="145" r="5.7" fill="#FFFFFF" stroke="none"/>
+<circle cx="400" cy="49" r="5.7" fill="#B8B8B8" stroke="none"/>
 <circle cx="400" cy="65" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="400" cy="81" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="400" cy="97" r="5.7" fill="#292929" stroke="none"/>
+<circle cx="400" cy="81" r="5.7" fill="#E5E5E5" stroke="none"/>
+<circle cx="400" cy="97" r="5.7" fill="#FFFFFF" stroke="none"/>
 <circle cx="400" cy="113" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="400" cy="129" r="5.7" fill="#292929" stroke="none"/>
+<circle cx="400" cy="129" r="5.7" fill="#E5E5E5" stroke="none"/>
 <circle cx="400" cy="145" r="5.7" fill="#FFFFFF" stroke="none"/>
-<circle cx="416" cy="49" r="5.7" fill="#B8B8B8" stroke="none"/>
-<circle cx="416" cy="65" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="416" cy="81" r="5.7" fill="#E5E5E5" stroke="none"/>
-<circle cx="416" cy="97" r="5.7" fill="#FFFFFF" stroke="none"/>
-<circle cx="416" cy="113" r="5.7" fill="#292929" stroke="none"/>
-<circle cx="416" cy="129" r="5.7" fill="#E5E5E5" stroke="none"/>
-<circle cx="416" cy="145" r="5.7" fill="#FFFFFF" stroke="none"/>
+<circle cx="416" cy="49" r="5.7" fill="#292929" stroke="none"/>
 </svg>
