@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="432" height="162" viewBox="0 0 432 162" role="img">
-<title>Public contribution calendar, 2026-06-28 to 2026-12-22</title>
+<title>Public contribution calendar, 2026-06-28 to 2026-12-23</title>
 <rect width="432" height="162" fill="#080808"/>
-<text x="12" y="26" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="15" font-weight="400" letter-spacing="0" fill="#E5E5E5">2026-06-28  —  2026-12-22</text>
+<text x="12" y="26" font-family="SFMono-Regular, Consolas, Liberation Mono, monospace" font-size="15" font-weight="400" letter-spacing="0" fill="#E5E5E5">2026-06-28  —  2026-12-23</text>
 <circle cx="351" cy="21" r="5.7" fill="#292929" stroke="none"/>
 <g opacity=".58"><circle cx="367" cy="21" r="5.7" fill="#B8B8B8" stroke="none"/>
 </g><circle cx="383" cy="21" r="5.7" fill="#B8B8B8" stroke="none"/>
@@ -184,5 +184,6 @@
 <circle cx="400" cy="145" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="416" cy="49" r="5.7" fill="#292929" stroke="none"/>
 <circle cx="416" cy="65" r="5.7" fill="#B8B8B8" stroke="none"/>
-<circle cx="416" cy="81" r="5.7" fill="#B8B8B8" stroke="none"/>
-</svg>
+<circle cx="416" cy="81" r="5.7" fill="#E5E5E5" stroke="none"/>
+<g opacity=".58"><circle cx="416" cy="97" r="5.7" fill="#B8B8B8" stroke="none"/>
+</g></svg>
