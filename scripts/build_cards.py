@@ -56,6 +56,17 @@ PROJECTS = [
 ]
 
 
+def signal(route):
+    return """<style>
+@media (prefers-reduced-motion: no-preference) {
+  .signal {animation: transmit 5s linear infinite}
+  @keyframes transmit {0% {stroke-dashoffset:60} 80%,100% {stroke-dashoffset:-510}}
+}
+</style>
+""" + path(route, WHITE, 4, attrs='class="signal" pathLength="500" '
+           'stroke-linecap="round" stroke-dasharray="50 600" stroke-dashoffset="60"')
+
+
 def coordinates():
     drawing = ""
     for i in range(-3, 4):
@@ -66,7 +77,7 @@ def coordinates():
                     PALE, 1.6)
     drawing += path("M125 91L185 61V114L125 91", GREY, 1, attrs='stroke-dasharray="4 3"')
     drawing += path("M125 91L185 61m-13 -1l13 1 -7 11", WHITE, 2.5)
-    return drawing + dot(125, 91)
+    return drawing + dot(125, 91) + signal("M125 12V91L185 61V114L125 91")
 
 
 def waves():
@@ -78,6 +89,8 @@ def waves():
             y = 80 + (22+26*t)*sin(x/14 + n*t) + 6*sin(x/6) + n*5*t
             points.append(f"{x},{y:.1f}")
         drawing += path("M"+" ".join(points), WHITE if n == 0 else GREY, 1.6 if n == 0 else .9)
+        if n == 0:
+            drawing += signal("M" + " ".join(points))
     return drawing
 
 
@@ -89,7 +102,7 @@ def tether():
         drawing += dot(x, 80, 6)
     for i in range(-4, 5):
         drawing += path(f"M58 80C98 {80+i*32} 152 {80-i*32} 192 80", PALE, 1.4)
-    return drawing
+    return drawing + signal("M58 80C98 176 152 -16 192 80C152 176 98 -16 58 80")
 
 
 def graph():
@@ -99,7 +112,7 @@ def graph():
         drawing += path(f"M10 80H32L82 {y}H168L218 80H240", color, 2 if y == 24 else 1)
         for x in (82, 168):
             drawing += dot(x, y, 6, INK, GREY)
-    return drawing + dot(10, 80, 5) + dot(240, 80, 5)
+    return drawing + dot(10, 80, 5) + dot(240, 80, 5) + signal("M10 80H32L82 24H168L218 80H240")
 
 
 def clocks():
@@ -110,7 +123,7 @@ def clocks():
         drawing += path(f"M{x} 65v-36h18v36h21", WHITE, 2)
         drawing += path(f"M{x+i*3} 131v-36h18v36h24", GREY, 2)
         drawing += path(f"M{x} 65l{i*3} 30", GREY)
-    return drawing
+    return drawing + signal("M5 65" + "v-36h18v36h21"*6)
 
 
 def pipeline():
@@ -125,7 +138,7 @@ def pipeline():
     drawing += path("M203 139l6 -7 6 7", WHITE, 2)
     for x in (63, 112, 160, 209):
         drawing += dot(x, 121, 8, INK, PALE)
-    return drawing + dot(209, 121, 4) + dot(63, 121, 4)
+    return drawing + dot(209, 121, 4) + dot(63, 121, 4) + signal("M146 57H228V121H33V96")
 
 
 def motor():
@@ -145,7 +158,8 @@ def motor():
         drawing += dot(194, 78, r, "none", PALE)
     for angle in range(0, 360, 15):
         drawing += group(f"rotate({angle} 194 78)", path("M194 41v5", GREY, 1.5))
-    return drawing + dot(194, 78, 4) + dot(194, 140)
+    return drawing + dot(194, 78, 4) + dot(194, 140) + signal(
+        "M76 53V25h14v-12h9v12h14v-12h9v12h14v-12h9v12h49v16A37 37 0 0 1 194 115V140H74V116")
 
 
 def network():
@@ -159,7 +173,8 @@ def network():
         drawing += path(f"M{x-10} {y-4}h20l-4 -4M{x+10} {y+4}h-20l4 4", PALE, 1.5)
     for x in (103, 119, 135):
         drawing += path(f"M{x} 50h8v6h-8Z", WHITE, 1, WHITE)
-    return drawing + dot(94, 86, 3, INK, GREY) + dot(156, 86, 3, INK, GREY)
+    return drawing + dot(94, 86, 3, INK, GREY) + dot(156, 86, 3, INK, GREY) + signal(
+        "M19 53H62L125 119 188 53H231")
 
 
 def spectrum():
@@ -180,7 +195,7 @@ def spectrum():
                    for center, height in ((1, 36), (6, 100), (12, 58), (18, 79), (24, 28)))
         height = round(peak + 6 + 7*sin(i*1.4)**2)
         drawing += path(f"M{135+i*4} 130v-{height}", WHITE if height > 40 else GREY, 2)
-    return drawing
+    return drawing + signal("M" + " ".join(samples) + "L109 80H127")
 
 
 DRAW = {"gemma-cli": pipeline, "motor-driver": motor, "sdn": network, "iot-noise": spectrum,

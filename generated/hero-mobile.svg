@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="452" viewBox="0 0 420 452" role="img">
-<title>Arjun Karuthirumarajan — AI systems   /   Accelerators   /   Robotics</title>
+<title>Arjun K Rajan — AI systems   /   Accelerators   /   Robotics</title>
 <rect width="420" height="452" fill="#080808"/>
 <g transform="translate(210 185) scale(.69)">
 <defs>
@@ -768,8 +768,7 @@
 <circle cx="0" cy="260" r="4" fill="#FFFFFF" stroke="#080808"/>
 <circle cx="248" cy="327" r="4" fill="#FFFFFF" stroke="#080808"/>
 </g>
-<text x="24" y="58" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.7999999999999998" fill="#FFFFFF">Arjun</text>
-<text x="24" y="101" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="40" font-weight="700" letter-spacing="-1.7999999999999998" fill="#FFFFFF">Karuthirumarajan</text>
+<text x="24" y="92" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" letter-spacing="-2.52" fill="#FFFFFF">Arjun K Rajan</text>
 <text x="24" y="146" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="20" font-weight="400" letter-spacing="-0.3" fill="#E5E5E5">AI systems   /   Accelerators   /   Robotics</text>
 <text x="24" y="175" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="400" letter-spacing="0" fill="#B8B8B8">From neural networks to the silicon beneath them.</text>
 </svg>

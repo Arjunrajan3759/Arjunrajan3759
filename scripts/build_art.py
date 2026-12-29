@@ -2,7 +2,7 @@
 from utils import (BLACK, BORDER, GREY, INK, LINE, PALE, WHITE, PHONE, INSET,
                    WIDTH, PAD, dot, group, label, path, save)
 
-NAME = "Arjun Karuthirumarajan"
+NAME = "Arjun K Rajan"
 FIELDS = "AI systems   /   Accelerators   /   Robotics"
 LINE_ONE = "From neural networks to the silicon beneath them."
 
@@ -88,10 +88,8 @@ def hero(phone):
     w, h = (PHONE, 452) if phone else (1200, 394)
     x = INSET if phone else 54
     body = group("translate(210 185) scale(.69)" if phone else "translate(906 4) scale(.98)", package())
-    size = 40 if phone else 68
-    for i, word in enumerate(NAME.split()):
-        y = (58 + i*43) if phone else (113 + i*72)
-        body += label(x, y, word, size, WHITE, 700, -size*.045)
+    size = 56 if phone else 86
+    body += label(x, 92 if phone else 177, NAME, size, WHITE, 700, -size*.045)
     body += label(x, 146 if phone else 254, FIELDS, 20 if phone else 28, PALE, 400, -.3)
     body += label(x, 175 if phone else 303, LINE_ONE, 16 if phone else 22, GREY)
     save("hero-mobile" if phone else "hero", w, h, NAME + " — " + FIELDS, body)

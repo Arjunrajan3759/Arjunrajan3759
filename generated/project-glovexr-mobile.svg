@@ -33,6 +33,13 @@
 <path d="M200 65v-36h18v36h21" fill="none" stroke="#FFFFFF" stroke-width="2" />
 <path d="M215 131v-36h18v36h24" fill="none" stroke="#B8B8B8" stroke-width="2" />
 <path d="M200 65l15 30" fill="none" stroke="#B8B8B8" stroke-width="1" />
+<style>
+@media (prefers-reduced-motion: no-preference) {
+  .signal {animation: transmit 5s linear infinite}
+  @keyframes transmit {0% {stroke-dashoffset:60} 80%,100% {stroke-dashoffset:-510}}
+}
+</style>
+<path d="M5 65v-36h18v36h21v-36h18v36h21v-36h18v36h21v-36h18v36h21v-36h18v36h21v-36h18v36h21" fill="none" stroke="#FFFFFF" stroke-width="4" class="signal" pathLength="500" stroke-linecap="round" stroke-dasharray="50 600" stroke-dashoffset="60"/>
 </g>
 <path d="M376 42l16 -16m-15 0h15v15" fill="none" stroke="#E5E5E5" stroke-width="2" />
 </svg>

@@ -25,16 +25,18 @@ def validate():
                 raise ValueError(f"Unexpected index or tools in {file.name}")
         link = f"https://github.com/{USER}/{project.repo}"
         card = readme.split(f'<a href="{link}">', 1)[-1].split("</a>", 1)[0]
-        if (readme.count(f'href="{link}"') != 1 or
-                any(f'generated/project-{project.key}{suffix}.svg"' not in card
+        if (readme.count(f'href="{link}"') != 1 or not card.startswith("<img ") or
+                any(f'generated/project-{project.key}{suffix}.svg' not in card
                     for suffix in ("", "-mobile")) or
                 any(s not in card for s in (project.title, project.hook, project.detail))):
             raise ValueError(f"Check project link and alt text for {project.key}")
 
-    refs = re.findall(r'(?:src|srcset)="([^"]+)"', readme)
+    refs = {candidate.strip().split()[0]
+            for value in re.findall(r'(?:src|srcset)="([^"]+)"', readme)
+            for candidate in value.split(",")}
     files = {f"generated/{file.name}" for file in OUT.glob("*.svg")}
-    if files != set(refs):
-        raise ValueError(f"Unexpected or missing assets: {files ^ set(refs)}")
+    if files != refs:
+        raise ValueError(f"Unexpected or missing assets: {files ^ refs}")
     for ref in refs:
         xml = (ROOT / ref).read_text(encoding="utf-8")
         svg = ElementTree.fromstring(xml)
